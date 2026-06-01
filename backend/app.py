@@ -41,6 +41,8 @@ def metadata():
             {"label": "Goat", "value": 3},
             {"label": "Horse", "value": 4},
             {"label": "Pig", "value": 5},
+            {"label": "Cat", "value": 6},
+            {"label": "Chicken", "value": 8},
             {"label": "Sheep", "value": 7}
         ],
 
